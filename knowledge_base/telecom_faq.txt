@@ -1,0 +1,6 @@
+Internet slow issues are often caused by maintenance or high traffic.
+If recharge is successful but service not active, wait 15 minutes.
+Restart your router to fix connectivity problems.
+SIM blocked issues can occur due to KYC verification failure.
+If money deducted but recharge failed, refund takes 5-7 working days.
+Network outages are usually resolved within 24 hours.
